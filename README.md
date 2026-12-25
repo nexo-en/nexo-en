@@ -3,6 +3,8 @@
 Minimalist interfaces, predictable architecture, and fast production web apps.  
 Building commercial frontends, SaaS dashboards, interactive web apps, and high-converting landing pages with **React**, **TypeScript**, and **SCSS**.
 
+**Live Portfolio (EN / UA + Interactive Demos):** [nexo-en.github.io/nexo-portfolio](https://nexo-en.github.io/nexo-portfolio/)
+
 ---
 
 ### Core Stack
